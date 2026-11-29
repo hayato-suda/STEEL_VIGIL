@@ -1,0 +1,27 @@
+# ===== Unreal Engine が自動生成するもの（Git 管理しない）=====
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# ===== IDE・エディタの一時ファイル =====
+.vs/
+.idea/
+*.suo
+*.user
+*.sln
+
+# ===== OS の生成ファイル =====
+Thumbs.db
+.DS_Store
+
+# ===== ログ =====
+*.log
+
+Content/Megapack/
+Content/StarterBundle/
+Content/ParagonWraith/
+Content/StorageHouse/
+
+*_BuiltData.uasset
